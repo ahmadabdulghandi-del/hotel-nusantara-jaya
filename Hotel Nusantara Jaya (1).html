@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotel Nusantara Jaya</title>
+<meta name="claude:search" content="Situs hotel bernama Hotel Nusantara Jaya. Pengunjung melihat daftar tipe kamar beserta harga per malam dan fasilitas tiap kamar, serta fasilitas umum hotel. Tampilan bernuansa batik dengan warna biru indigo dan emas. Mirip brosur atau halaman daftar harga hotel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#18213a; --muted:#566079;
+  --indigo:#1d2b53; --indigo-ink:#f3f5f7; --gold:#b98319; --line:#d9dee7; --jade:#2c6e62;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10162b; --surface:#192040; --ink:#eef1f8; --muted:#a6afc6;
+    --indigo:#0a0f20; --indigo-ink:#eef1f8; --gold:#e0b04e; --line:#2c3558; --jade:#6fc2b0;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10162b; --surface:#192040; --ink:#eef1f8; --muted:#a6afc6;
+  --indigo:#0a0f20; --indigo-ink:#eef1f8; --gold:#e0b04e; --line:#2c3558; --jade:#6fc2b0;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Karla,system-ui,sans-serif}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+.hero{
+  background-color:var(--indigo);color:var(--indigo-ink);
+  background-image:
+    radial-gradient(circle at 50% 50%, transparent 0 9px, rgba(224,176,78,.22) 9px 10px, transparent 10px 20px, rgba(224,176,78,.14) 20px 21px, transparent 21px),
+    radial-gradient(circle at 50% 50%, transparent 0 9px, rgba(224,176,78,.22) 9px 10px, transparent 10px 20px, rgba(224,176,78,.14) 20px 21px, transparent 21px);
+  background-size:56px 56px;background-position:0 0,28px 28px;
+  padding:72px 0 64px;
+}
+.hero h1{font-size:clamp(2.6rem,8vw,5rem);max-width:12ch}
+.hero p{max-width:46ch;margin:18px 0 28px;color:inherit;opacity:.88;font-size:1.1rem}
+.btn{display:inline-block;background:var(--gold);color:#18213a;font-weight:700;padding:13px 24px;border-radius:999px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+
+section{padding:56px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+h2{font-size:clamp(1.8rem,4vw,2.5rem)}
+.sub{color:var(--muted);margin:6px 0 0}
+
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.room{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.room.top{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.badge{align-self:flex-start;background:var(--gold);color:#18213a;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;margin-bottom:10px}
+.room h3{font-size:1.6rem}
+.size{color:var(--muted);font-size:.95rem;margin:4px 0 14px}
+.price{font-family:"DM Serif Display",Georgia,serif;font-size:2rem;line-height:1}
+.price small{font:400 .95rem Karla,sans-serif;color:var(--muted)}
+.room ul{list-style:none;padding:0;margin:16px 0 0;border-top:1px solid var(--line)}
+.room li{padding:7px 0 7px 26px;position:relative;border-bottom:1px solid var(--line)}
+.room li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:6px;border-left:2px solid var(--jade);border-bottom:2px solid var(--jade);transform:rotate(-45deg)}
+
+.fac{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.fac div{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:-1px -1px 0 0}
+.fac h3{font-size:1.2rem;margin-bottom:4px}
+.fac p{margin:0;color:var(--muted);font-size:.97rem}
+
+.note{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:16px 20px;color:var(--muted);font-size:.95rem}
+footer{background:var(--indigo);color:var(--indigo-ink);padding:36px 0;margin-top:24px}
+footer p{margin:4px 0;opacity:.85}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Hotel Nusantara Jaya</h1>
+    <p>Menginap nyaman dengan sentuhan budaya Indonesia. Pilih kamar sesuai kebutuhan Anda; semua harga tertera per malam.</p>
+    <a class="btn" href="#kamar">Lihat harga kamar</a>
+  </div>
+</header>
+
+<main>
+<section id="kamar">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Tipe kamar dan harga</h2>
+        <p class="sub">Harga per kamar, per malam, sudah termasuk sarapan.</p>
+      </div>
+    </div>
+    <div class="rooms" id="rooms"></div>
+  </div>
+</section>
+
+<section id="fasilitas" style="padding-top:8px">
+  <div class="wrap">
+    <div class="head"><div><h2>Fasilitas hotel</h2><p class="sub">Dapat digunakan oleh semua tamu yang menginap.</p></div></div>
+    <div class="fac" id="fac"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="note">Harga dan fasilitas di halaman ini adalah contoh awal. Ubah daftar <code>ROOMS</code> dan <code>FACILITIES</code> di bagian skrip untuk menyesuaikan dengan data hotel yang sebenarnya.</p>
+  </div>
+</section>
+</main>
+
+<footer id="kontak">
+  <div class="wrap">
+    <h3 style="font-size:1.5rem">Hotel Nusantara Jaya</h3>
+    <p>Reservasi: (021) 555-0123</p>
+    <p>Check-in 14.00 · Check-out 12.00</p>
+  </div>
+</footer>
+
+<script>
+const ROOMS = [
+  {name:"Standard", size:"22 m², 1 tempat tidur double", price:450000,
+   items:["AC","TV layar datar","Wi-Fi gratis","Kamar mandi dengan shower air panas","Sarapan untuk 2 orang"]},
+  {name:"Superior", size:"26 m², double atau twin", price:650000,
+   items:["AC","TV layar datar","Wi-Fi gratis","Kulkas mini","Meja kerja","Sarapan untuk 2 orang"]},
+  {name:"Deluxe", size:"32 m², 1 tempat tidur king", price:850000, top:true,
+   items:["AC","Smart TV","Wi-Fi gratis","Kulkas mini dan teko listrik","Balkon pribadi","Sarapan untuk 2 orang"]},
+  {name:"Family Suite", size:"48 m², 2 kamar tidur", price:1350000,
+   items:["2 AC","Ruang keluarga","Smart TV","Wi-Fi gratis","Bathtub","Sarapan untuk 4 orang"]}
+];
+const FACILITIES = [
+  ["Kolam renang","Kolam terbuka untuk dewasa dan anak, buka pukul 06.00–20.00."],
+  ["Restoran","Menu Nusantara dan internasional, sarapan setiap pagi."],
+  ["Wi-Fi gratis","Tersedia di seluruh kamar dan area umum."],
+  ["Parkir","Area parkir luas untuk mobil dan motor, tanpa biaya tambahan."],
+  ["Ruang rapat","Kapasitas hingga 40 orang, dilengkapi proyektor."],
+  ["Resepsionis 24 jam","Layanan check-in, informasi, dan antar-jemput bandara atas permintaan."]
+];
+const rp = n => "Rp " + n.toLocaleString("id-ID");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+document.getElementById("rooms").innerHTML = ROOMS.map(r => `
+  <article class="room${r.top ? " top" : ""}">
+    ${r.top ? '<span class="badge">Paling diminati</span>' : ""}
+    <h3>${esc(r.name)}</h3>
+    <p class="size">${esc(r.size)}</p>
+    <div class="price">${rp(r.price)} <small>/ malam</small></div>
+    <ul>${r.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+  </article>`).join("");
+
+document.getElementById("fac").innerHTML = FACILITIES.map(f =>
+  `<div><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></div>`).join("");
+</script>
+</body>
+</html>
